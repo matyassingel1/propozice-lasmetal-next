@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[91705,["/propozice-lasmetal-next/_next/static/chunks/07utziw.d7dws.js","/propozice-lasmetal-next/_next/static/chunks/04fan.blcbls2.js"],"ClientPageRoot"]
+3:I[23653,["/propozice-lasmetal-next/_next/static/chunks/07utziw.d7dws.js","/propozice-lasmetal-next/_next/static/chunks/04fan.blcbls2.js","/propozice-lasmetal-next/_next/static/chunks/0~ui6g74hs_mk.js","/propozice-lasmetal-next/_next/static/chunks/0fz4mx8199~n9.js"],"default"]
+6:I[21879,["/propozice-lasmetal-next/_next/static/chunks/07utziw.d7dws.js","/propozice-lasmetal-next/_next/static/chunks/04fan.blcbls2.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-lasmetal-next/_next/static/chunks/0~ui6g74hs_mk.js","async":true}],["$","script","script-1",{"src":"/propozice-lasmetal-next/_next/static/chunks/0fz4mx8199~n9.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kcDNwWQd9IIkQvEGIjD3J"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
